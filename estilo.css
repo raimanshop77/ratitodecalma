@@ -66,6 +66,15 @@ a { color: var(--verde); }
   border: 1px solid var(--borde);
   border-radius: 4px;
 }
+.video-cabecera {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 0 auto 1.5rem;
+  border-radius: 8px;
+  background: #000;
+}
 .tarjeta::after { content: ""; display: block; clear: both; }
 .aviso {
   font-size: 0.85rem;
