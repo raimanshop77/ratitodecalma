@@ -53,6 +53,8 @@ header a.logo {
   text-decoration: none;
   font-size: 1.15rem;
 }
+header a.logo { display: flex; align-items: center; gap: 0.9rem; }
+header a.logo img { height: 46px; width: auto; display: block; }
 nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
 nav a {
   color: var(--texto);
@@ -154,19 +156,27 @@ p { max-width: 68ch; }
 /* Lista de libros: filas, no tarjetas iguales */
 .fila {
   display: grid;
-  grid-template-columns: 150px 1fr;
+  grid-template-columns: auto 1fr;
   gap: clamp(1rem, 3vw, 2rem);
   align-items: start;
   padding: 1.5rem 0;
   border-top: 1px solid var(--borde);
 }
 .fila:last-child { border-bottom: 1px solid var(--borde); }
-.fila .portada {
-  width: 150px;
+/* Portada (frente) y contraportada, lado a lado y grandes */
+.pareja {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(0.75rem, 2vw, 1.1rem);
+  align-items: flex-start;
+  margin: 0 0 1rem;
+}
+.pareja .portada {
+  width: 260px;
+  max-width: 100%;
   height: auto;
   border-radius: 6px;
   box-shadow: var(--sombra);
-  float: none;
   margin: 0;
   border: 0;
 }
@@ -225,13 +235,11 @@ p { max-width: 68ch; }
 }
 .tarjeta::after { content: ""; display: block; clear: both; }
 .portada {
-  float: right;
-  width: 140px;
-  max-width: 40%;
+  width: 260px;
+  max-width: 100%;
   height: auto;
-  margin: 0 0 0.6rem 1rem;
-  border: 1px solid var(--borde);
-  border-radius: 4px;
+  border-radius: 6px;
+  box-shadow: var(--sombra);
 }
 .video-cabecera {
   display: block;
@@ -260,7 +268,7 @@ footer {
 
 @media (max-width: 720px) {
   .fila { grid-template-columns: 1fr; }
-  .fila .portada { width: min(220px, 70%); }
+  .pareja .portada { width: calc(50% - 0.4rem); }
   .destacado { grid-template-columns: 1fr; }
 }
 
