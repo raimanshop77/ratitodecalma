@@ -57,6 +57,16 @@ a { color: var(--verde); }
   padding: 1rem 1.2rem;
   margin: 1rem 0;
 }
+.portada {
+  float: right;
+  width: 140px;
+  max-width: 40%;
+  height: auto;
+  margin: 0 0 0.6rem 1rem;
+  border: 1px solid var(--borde);
+  border-radius: 4px;
+}
+.tarjeta::after { content: ""; display: block; clear: both; }
 .aviso {
   font-size: 0.85rem;
   color: #6b6b6b;
