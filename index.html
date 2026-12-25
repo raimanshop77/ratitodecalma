@@ -10,60 +10,95 @@
 <body>
 <header>
   <a class="logo" href="index.html">Hora de Pintar y Pequeños Cracks</a>
-  <nav>
-    <a href="mandalas-para-mayores.html">Mandalas para mayores</a>
-    <a href="regalos-abuelos.html">Regalos para abuelos</a>
+  <nav aria-label="Principal">
+    <a href="libros.html">Todos los libros</a>
+    <a href="mandalas-para-mayores.html">Mandalas</a>
     <a href="pixel-por-numeros.html">Pixel por números</a>
-    <a href="retos-futbol-ninos.html">Fútbol para niños</a>
+    <a href="retos-futbol-ninos.html">Fútbol</a>
+    <a href="regalos-abuelos.html">Regalos</a>
   </nav>
 </header>
 
-<main>
-  <video class="video-cabecera" src="video-promo.mp4" poster="portada-mandalas-mayores-1.png" controls muted playsinline preload="metadata" aria-label="Vídeo de presentación de Hora de Pintar y Pequeños Cracks">
-    Tu navegador no puede reproducir este vídeo.
+<section class="hero">
+  <video autoplay muted loop playsinline preload="auto" poster="portada-mandalas-mayores-1.png" aria-hidden="true" tabindex="-1">
+    <source src="video-promo.mp4" type="video/mp4">
   </video>
-  <h1>Un ratito de calma con lápiz y papel</h1>
-  <p>Libros para colorear y pasatiempos pensados para sentarse, respirar y hacer algo con las manos sin prisa. Aquí encontrarás guías para elegir y los libros que hemos publicado.</p>
-
-  <h2>Para colorear</h2>
-  <div class="tarjeta">
-    <img class="portada" src="portada-mandalas-mayores-1.png" alt="Portada de Mandalas grandes y fáciles para personas mayores, volumen 1">
-    <strong>Mandalas grandes y fáciles para personas mayores</strong>
-    <p>Trazo grueso, zonas amplias y una cara por hoja. Disponible en volumen 1 y en edición 2 en 1.</p>
-    <a class="boton" href="https://www.amazon.es/dp/B0HW644ZNR">Volumen 1 en Amazon</a>
-    <a class="boton" href="https://www.amazon.es/dp/B0HX9BN8L4">Edición 2 en 1 en Amazon</a>
-    <p><a href="mandalas-para-mayores.html">Leer la guía para elegir</a></p>
+  <div class="hero-texto">
+    <h1>Un rato de calma con lápiz y papel</h1>
+    <p>Libros para colorear y pasatiempos para sentarse sin prisa: mandalas de trazo grueso, pixel por números y retos de fútbol.</p>
+    <a class="boton grande" href="libros.html">Ver los libros</a>
   </div>
-  <div class="tarjeta">
-    <img class="portada" src="portada-pixel-1.png" alt="Portada de Pixel por números para adultos, volumen 1">
-    <strong>Pixel por números para adultos</strong>
-    <p>Láminas con casillas numeradas para pintar pixel a pixel. Relajante y fácil de seguir.</p>
-    <a class="boton" href="https://www.amazon.es/dp/B0HX9ZLTH6">Ver en Amazon</a>
-    <p><a href="pixel-por-numeros.html">Cómo empezar</a></p>
-  </div>
+</section>
 
-  <h2>Pasatiempos para niños</h2>
-  <div class="tarjeta">
-    <img class="portada" src="portada-futbol-2en1.png" alt="Portada de Retos de fútbol para niños, edición 2 en 1">
-    <strong>Retos de fútbol para niños</strong>
-    <p>Desafíos de habilidad con el balón, reglas, adivinanzas, sopas de letras y laberintos para niños de 7 a 12 años. Se puede hacer en casa, en el parque o en familia.</p>
-    <a class="boton" href="https://www.amazon.es/dp/B0HW5V2ZLM">Volumen 1 en Amazon</a>
-    <a class="boton" href="https://www.amazon.es/dp/B0HW81B3YT">Volumen 2 en Amazon</a>
-    <a class="boton" href="https://www.amazon.es/dp/B0HW6HY17Y">Edición 2 en 1 en Amazon</a>
-    <p><a href="retos-futbol-ninos.html">Leer la guía de retos</a></p>
-  </div>
+<main>
+  <section aria-labelledby="colorear">
+    <h2 id="colorear">Para colorear</h2>
 
-  <h2>Catálogo</h2>
-  <p><a href="libros.html">Ver los 12 libros, también los que llegan pronto</a></p>
+    <article class="fila">
+      <img class="portada" src="portada-mandalas-mayores-2en1.png" alt="Portada de Mandalas grandes y fáciles para personas mayores, edición 2 en 1">
+      <div>
+        <h3>Mandalas grandes y fáciles para personas mayores</h3>
+        <p>Trazo grueso, zonas amplias y una cara por hoja. Cien mandalas en la edición 2 en 1 o cincuenta en el volumen 1.</p>
+        <a class="boton" href="https://www.amazon.es/dp/B0HX9BN8L4">Edición 2 en 1</a>
+        <a class="boton secundario" href="https://www.amazon.es/dp/B0HW644ZNR">Volumen 1</a>
+      </div>
+    </article>
 
-  <h2>Ideas de regalo</h2>
-  <p><a href="regalos-abuelos.html">Regalos para abuelos que de verdad se usan</a></p>
+    <article class="fila">
+      <img class="portada" src="portada-pixel-1.png" alt="Portada de Pixel por números para adultos, volumen 1">
+      <div>
+        <h3>Pixel por números para adultos</h3>
+        <p>Láminas con casillas numeradas para pintar pixel a pixel. Relajante y fácil de seguir.</p>
+        <a class="boton" href="https://www.amazon.es/dp/B0HX9ZLTH6">Ver en Amazon</a>
+      </div>
+    </article>
+  </section>
 
-  <p class="aviso">Como Asociado de Amazon, Hora de Pintar y Pequeños Cracks obtiene ingresos por las compras adecuadas. Los enlaces a Amazon.es pueden ser enlaces de afiliado. <a href="aviso-legal.html">Aviso legal</a></p>
+  <section aria-labelledby="futbol">
+    <h2 id="futbol">Pasatiempos para niños</h2>
+
+    <article class="fila">
+      <img class="portada" src="portada-futbol-2en1.png" alt="Portada de Retos de fútbol para niños, edición 2 en 1">
+      <div>
+        <h3>Retos de fútbol para niños</h3>
+        <p>Desafíos de habilidad con el balón, reglas, adivinanzas, sopas de letras y laberintos para niños de 7 a 12 años.</p>
+        <a class="boton" href="https://www.amazon.es/dp/B0HW6HY17Y">Edición 2 en 1</a>
+        <a class="boton secundario" href="https://www.amazon.es/dp/B0HW5V2ZLM">Volumen 1</a>
+        <a class="boton secundario" href="https://www.amazon.es/dp/B0HW81B3YT">Volumen 2</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="destacado" aria-labelledby="regalos">
+    <div>
+      <h2 id="regalos">Ideas para regalar</h2>
+      <p>Un libro para colorear no necesita instrucciones ni cargadores. Se deja a mano y se retoma cuando apetece.</p>
+      <a class="boton" href="regalos-abuelos.html">Leer la guía de regalos</a>
+    </div>
+    <img src="portada-mandalas-mayores-2en1.png" alt="Portada de Mandalas grandes y fáciles para personas mayores, edición 2 en 1, para regalar">
+  </section>
+
+  <section class="guias" aria-labelledby="guias">
+    <h2 id="guias">Guías para elegir</h2>
+    <ul>
+      <li><a href="mandalas-para-mayores.html">Cómo elegir un libro de mandalas grandes <span aria-hidden="true">→</span></a></li>
+      <li><a href="regalos-abuelos.html">Regalos para abuelos que de verdad se usan <span aria-hidden="true">→</span></a></li>
+      <li><a href="pixel-por-numeros.html">Cómo empezar con el pixel por números <span aria-hidden="true">→</span></a></li>
+      <li><a href="retos-futbol-ninos.html">Retos de fútbol para hacer en casa <span aria-hidden="true">→</span></a></li>
+      <li><a href="libros.html">Todos los libros, también los que llegan pronto <span aria-hidden="true">→</span></a></li>
+    </ul>
+  </section>
+
+  <p class="aviso">Como Asociado de Amazon, el titular obtiene ingresos por las compras adecuadas. Los enlaces a Amazon.es pueden ser enlaces de afiliado. <a href="aviso-legal.html">Aviso legal</a></p>
 </main>
 
-<footer>
-  © Hora de Pintar y Pequeños Cracks. <a href="aviso-legal.html">Aviso legal</a>
-</footer>
+<footer>© Raúl Pérez Rincón · Hora de Pintar y Pequeños Cracks · <a href="aviso-legal.html">Aviso legal</a></footer>
+
+<script>
+  // Respeta a quien tiene activada la opción de reducir movimiento.
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelector('.hero video').pause();
+  }
+</script>
 </body>
 </html>
